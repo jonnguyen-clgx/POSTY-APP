@@ -1,0 +1,16 @@
+{
+  "name": "posty-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple Node.js blog app that serves Markdown posts from a folder.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "gray-matter": "^4.0.3",
+    "markdown-it": "^14.1.0"
+  }
+}
